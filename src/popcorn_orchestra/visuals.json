@@ -1,0 +1,20 @@
+{
+  "seed": 42042,
+  "kernel": {
+    "latitude_segments": 24,
+    "longitude_segments": 40,
+    "base_scale": [0.145, 0.108, 0.086],
+    "size_variation": 0.12,
+    "shape_variation": 0.12,
+    "base_color": [0.78, 0.53, 0.25, 1.0],
+    "color_variation": 0.06
+  },
+  "popcorn": {
+    "min_lobes": 6,
+    "max_lobes": 9,
+    "lobe_scale_variation": 0.18,
+    "position_jitter": 0.025,
+    "color_variation": 0.06
+  },
+  "overrides": {}
+}
