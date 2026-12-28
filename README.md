@@ -1,8 +1,12 @@
-﻿# Popcorn Orchestra
+# Popcorn Orchestra
 
 A three-person engineering project building a physically motivated 3D popcorn simulator, then using its performances as a foundation for machine-learning experiments.
 
 Our guiding principle is **simplify the mathematics, not the phenomenon**. We preserve the important causes of popping without simulating individual molecules.
+
+## Explore the simulation
+
+Follow the model from [heat transfer](src/popcorn_orchestra/physics/thermal.py) and [pressure](src/popcorn_orchestra/physics/pressure.py) to the [interactive batch machine](src/popcorn_orchestra/machine.py). The [architecture notes](ARCHITECTURE.md) describe how the parts fit together. The [roadmap](ROADMAP.md) covers planned work.
 
 ## What works now
 
